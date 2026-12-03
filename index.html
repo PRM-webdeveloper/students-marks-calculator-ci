@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">STUDENT TOOLKIT</p>
+    <h1>Marks Calculator</h1>
+    <p class="intro">Enter marks for five subjects to calculate your result.</p>
+
+    <form id="marks-form">
+      <label>Student name
+        <input id="student-name" type="text" placeholder="Enter your name" required maxlength="60">
+      </label>
+      <div class="subjects">
+        <label>Subject 1 <input class="mark" type="number" min="0" max="100" value="0" required></label>
+        <label>Subject 2 <input class="mark" type="number" min="0" max="100" value="0" required></label>
+        <label>Subject 3 <input class="mark" type="number" min="0" max="100" value="0" required></label>
+        <label>Subject 4 <input class="mark" type="number" min="0" max="100" value="0" required></label>
+        <label>Subject 5 <input class="mark" type="number" min="0" max="100" value="0" required></label>
+      </div>
+      <button type="submit">Calculate result</button>
+    </form>
+
+    <section id="result" class="result" aria-live="polite" hidden>
+      <h2 id="result-title">Your result</h2>
+      <div class="stats">
+        <div><span>Total</span><strong id="total">0 / 500</strong></div>
+        <div><span>Percentage</span><strong id="percentage">0%</strong></div>
+        <div><span>Grade</span><strong id="grade">-</strong></div>
+      </div>
+      <p id="status" class="status"></p>
+    </section>
+    <p id="error" class="error" role="alert"></p>
+    <footer>Student Marks Calculator · Beginner JavaScript Project</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

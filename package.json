@@ -1,0 +1,12 @@
+{
+  "name": "student-marks-calculator-ci",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner Student Marks Calculator with GitHub Actions CI",
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "lint": "node scripts/lint.js",
+    "test": "node --test",
+    "build": "node scripts/build.js"
+  }
+}
