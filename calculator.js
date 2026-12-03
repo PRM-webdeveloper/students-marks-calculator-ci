@@ -22,3 +22,4 @@ export function calculateResult(marks) {
     status: percentage >= 40 ? 'Pass' : 'Fail'
   };
 }
+const=;
